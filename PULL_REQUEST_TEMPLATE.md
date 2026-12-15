@@ -50,6 +50,20 @@
 
 <!-- What could break, and for whom: consumers, layout, mobile, data, other services. -->
 
+**Review tier:** tier-1 / tier-2 / tier-3
+
+<!--
+tier-1  Stream lead     Customer money, or a revert will not fix it
+tier-2  Mid or senior   Recoverable, or only staff are affected
+tier-3  Junior, solo    Cannot touch money, stock or customers
+
+Two questions, in order: does a revert fix it completely, and if not, who is
+out of pocket and can we reach them? In doubt, pick the stricter tier, which
+is the lower number. In monorepo a bot applies the label automatically; say
+the tier and why here anyway, so the reviewer can see your reasoning and
+disagree with it.
+-->
+
 ## Other Notes
 
 <!-- Follow-up work or anything out of scope. Delete if there is none. -->
